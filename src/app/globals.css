@@ -9,6 +9,11 @@
    ========================================================================== */
 
 :root {
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "DM Sans", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
   --dark-bg: #0b0b0d;
   --dark-elevated: #141418;
   --dark-text: #f5f4f0;

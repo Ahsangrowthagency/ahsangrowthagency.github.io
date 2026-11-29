@@ -1,45 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import {
-  DM_Sans,
-  Instrument_Serif,
-  JetBrains_Mono,
-  Space_Grotesk,
-} from "next/font/google";
 import "./globals.css";
-
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-display",
-  display: "swap",
-});
-
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: ["400"],
-  style: ["normal", "italic"],
-  variable: "--font-serif",
-  display: "swap",
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-mono",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Ahsan Growth Agency — Digital Growth & Creative Studio",
   description:
-    "Independent digital marketing & growth studio in Lahore, Pakistan. YouTube, TikTok, Instagram & Facebook growth, custom Website Development, and executive CV writing. 24/7 direct WhatsApp support.",
+    "Independent digital marketing & growth agency in Lahore, Pakistan. YouTube, TikTok, Instagram & Facebook growth, custom Website Development, and executive CV writing. 24/7 direct WhatsApp support.",
   openGraph: {
     type: "website",
     title: "Ahsan Growth Agency — Digital Growth & Creative Studio",
@@ -68,17 +33,22 @@ export const viewport: Viewport = {
   themeColor: "#0b0b0d",
 };
 
+const GOOGLE_FONTS_HREF =
+  "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap";
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${dmSans.variable} ${spaceGrotesk.variable} ${instrumentSerif.variable} ${jetbrains.variable}`}
-    >
-      <body>{children}</body>
-    </html>
-  );
+      <html lang="en">
+        <head>
+          <link rel="preconnect" href="https://fonts.googleapis.com" />
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+          <link rel="stylesheet" href={GOOGLE_FONTS_HREF} />
+        </head>
+        <body>{children}</body>
+      </html>
+      );
 }

@@ -158,7 +158,7 @@ export function StudioPreloader() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.36, ease: [0.22, 1, 0.36, 1] }}
             >
-              DIGITAL GROWTH STUDIO &middot; LAHORE
+              DIGITAL GROWTH AGENCY &middot; LAHORE
             </motion.p>
 
             {/* Centered Progress Hairline + Live Percentage */}
