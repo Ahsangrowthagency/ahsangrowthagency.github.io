@@ -49,8 +49,6 @@ export const SITE_CONFIG = {
   email: "ahsangrowthagency@gmail.com",
   facebookUrl: "https://www.facebook.com/share/18aiWBWDWH/",
   siteUrl: "https://ahsangrowthagency.github.io/",
-  firebaseProject: "ahsan-growth-agency-93516",
-  firebaseApiKey: "AIzaSyDdQMJaqKk7vY1iKNNOM2i1QKoLpsQdi3A",
 } as const;
 
 export const SERVICE_DEFINITIONS: ServiceDefinition[] = [
@@ -266,18 +264,6 @@ export const OWNER_SKILLS: string[] = [
   "CV & Resume Writing",
 ];
 
-export const REVIEW_SERVICES: string[] = [
-  "Watch Time",
-  "Monetization",
-  "Subscribers",
-  "Followers",
-  "Likes",
-  "Views",
-  "Website Development",
-  "CV & Resume",
-  "Other",
-];
-
 export const SEED_REVIEWS: ReviewItem[] = [
   {
     n: "Fazan",
@@ -334,6 +320,18 @@ export const SEED_REVIEWS: ReviewItem[] = [
     s: 5,
     v: "Monetization",
     t: "Working team achi help krti h, mera channel b monetize ho gya h or earning alhamdulillah start ho gai h 💯",
+  },
+  {
+    n: "Syed Muhammad Hamza",
+    s: 5,
+    v: "Watch Time",
+    t: "Bhai Trusted hay, 💕 Kafi services la Chuka hn acha experience Raha mara. Jazal Allah Ahsan Sir ka.",
+  },
+  {
+    n: "SYED Bilal",
+    s: 5,
+    v: "Monetization",
+    t: "Alhamdulillah Trusted saller ha",
   },
 ];
 
